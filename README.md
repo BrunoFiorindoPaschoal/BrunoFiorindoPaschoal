@@ -4,7 +4,18 @@ M.Sc. student in **Mechatronics, Robotics and Biomechanical Engineering** at the
 
 I work where **optimization**, **machine learning** and **robotics** meet. Right now I'm a student research assistant at TUM's Laboratory for Product Development and Lightweight Design, building surrogate models and Solution Space methods for multidisciplinary design optimization.
 
-## ⭐ Featured project: [German Voice Tutor](https://github.com/BrunoFiorindoPaschoal/german-voice-tutor)
+## ⭐ Featured project: [Mars Rover Navigation](https://github.com/BrunoFiorindoPaschoal/Mars_Rover_Navigation)
+
+<a href="https://github.com/BrunoFiorindoPaschoal/Mars_Rover_Navigation"><img src="https://github.com/BrunoFiorindoPaschoal/Mars_Rover_Navigation/raw/main/media/hero.gif" alt="Rover driving around two boulders on Jezero crater terrain" width="600"></a>
+
+A skid-steer rover driving autonomously across **real Mars terrain** (a HiRISE DTM of Jezero crater) in **MuJoCo**, controlled by **ROS 2 Jazzy Nav2**:
+
+- C++ MuJoCo plugins: a ray-cast 2D/3D lidar and an in-sim teleport reset (1.4 s per run instead of 16.7 s per relaunch)
+- `ros2_control` diff-drive, an EKF (wheel odometry + gyro) and a 3D-lidar step-height hazard mapper feeding the Nav2 costmaps
+- a 20-scenario benchmark (flat / slope / rocks / sand) of planners (NavFn, Smac Hybrid-A\*) × controllers (DWB, MPPI, RPP), scored against MuJoCo ground truth, plus domain randomization (friction, mass, motor gain, sensor noise, latency)
+- Docker image and GitHub Actions CI; the hero video is a recorded run rendered in Blender
+
+## Also featured: [German Voice Tutor](https://github.com/BrunoFiorindoPaschoal/german-voice-tutor)
 
 A real-time **voice tutor for German (B2 → C1)** that I built and use for my own practice:
 
@@ -20,7 +31,8 @@ A real-time **voice tutor for German (B2 → C1)** that I built and use for my o
 
 ## Skills
 
-- **Programming:** Python, C/C++, MATLAB/Simulink, SQL, Git, Linux
+- **Programming:** Python, C/C++, MATLAB/Simulink, SQL, Git, Linux, Docker, GitHub Actions
+- **Robotics:** ROS 2 (Nav2, ros2_control, robot_localization), MuJoCo, sensor fusion (EKF), motion planning and control
 - **ML & AI:** LLM pipelines, AI agents (smolagents, LangGraph, LlamaIndex), MCP, deep reinforcement learning (Stable-Baselines3)
 - **Simulation & optimization:** gradient-based and topology optimization, surrogate modeling, MDO / Solution Spaces, FEM (FEniCS, COMSOL)
 - **Languages:** Portuguese (native), English (C1), German (B2)
