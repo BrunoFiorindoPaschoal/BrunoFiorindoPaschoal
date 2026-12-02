@@ -26,14 +26,15 @@ A real-time **voice tutor for German (B2 → C1)** that I built and use for my o
 
 ## Other projects
 
+- [**AWS_Whisper_Fine_Tunning**](https://github.com/BrunoFiorindoPaschoal/AWS_Whisper_Fine_Tunning): LoRA fine-tuning of Whisper-small for German speech recognition on a 6 GB GPU, traced a failed first run to the training-label style, and deployed the model on AWS SageMaker Serverless
 - [**cv-website**](https://github.com/BrunoFiorindoPaschoal/cv-website): my resume website in English, German and Portuguese (Hugo)
 - [**django-movie-reviews**](https://github.com/BrunoFiorindoPaschoal/django-movie-reviews): a Django web app with CRUD, categories, search, auth and reviews (USP Information Systems course)
 
 ## Skills
 
-- **Programming:** Python, C/C++, MATLAB/Simulink, SQL, Git, Linux, Docker, GitHub Actions
+- **Programming:** Python, C/C++, MATLAB/Simulink, SQL, Git, Linux, Docker, GitHub Actions, AWS (SageMaker, S3, IAM)
 - **Robotics:** ROS 2 (Nav2, ros2_control, robot_localization), MuJoCo, sensor fusion (EKF), motion planning and control
-- **ML & AI:** LLM pipelines, AI agents (smolagents, LangGraph, LlamaIndex), MCP, deep reinforcement learning (Stable-Baselines3)
+- **ML & AI:** LoRA / PEFT fine-tuning (Hugging Face), LLM pipelines, AI agents (smolagents, LangGraph, LlamaIndex), MCP, deep reinforcement learning (Stable-Baselines3)
 - **Simulation & optimization:** gradient-based and topology optimization, surrogate modeling, MDO / Solution Spaces, FEM (FEniCS, COMSOL)
 - **Languages:** Portuguese (native), English (C1), German (B2)
 
